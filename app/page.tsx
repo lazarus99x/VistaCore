@@ -79,7 +79,7 @@ export default function Home() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3 }}
           >
-            GLOBAL SIGNAL VENTURES
+            GSV
           </motion.span>
         </motion.div>
 
@@ -892,7 +892,7 @@ export default function Home() {
           </div>
         </div>
         <div className="mt-12 pt-8 border-t border-border text-center text-sm text-muted-foreground">
-          <p>© 2025 GLOBAL SIGNAL VENTURES. All rights reserved.</p>
+          <p>© 2018 GLOBAL SIGNAL VENTURES. All rights reserved.</p>
         </div>
       </footer>
     </div>
