@@ -37,7 +37,7 @@ export function AdminSidebar() {
           >
             <motion.img
               src="/leverfi.png"
-              alt="VistaCore"
+              alt="GLOBAL SIGNAL VENTURES"
               className="w-full h-full object-contain"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -50,7 +50,7 @@ export function AdminSidebar() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3 }}
           >
-            <Link href="/"> VistaCore </Link>
+            <Link href="/"> GLOBAL SIGNAL VENTURES </Link>
           </motion.span>
         </motion.div>
       </div>

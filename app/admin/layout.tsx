@@ -103,7 +103,7 @@ export default function AdminLayout({
               )}
             </svg>
           </button>
-          <span className="text-sm font-semibold text-foreground">VistaCore Admin</span>
+          <span className="text-sm font-semibold text-foreground">GLOBAL SIGNAL VENTURES Admin</span>
         </div>
         <AdminTopNav />
         <div className="flex-1 overflow-auto">{children}</div>

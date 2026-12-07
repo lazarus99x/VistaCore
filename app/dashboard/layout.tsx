@@ -50,7 +50,7 @@ export default function DashboardLayout({
               )}
             </svg>
           </button>
-          <span className="text-sm font-semibold text-foreground">VistaCore</span>
+          <span className="text-sm font-semibold text-foreground">GLOBAL SIGNAL VENTURES</span>
         </div>
         <TopNav />
         <div className="flex-1 overflow-auto">{children}</div>

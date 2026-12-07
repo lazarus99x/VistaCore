@@ -9,8 +9,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "VistaCore",
-  description: "VistaCore funding and automated trading platform",
+  title: "GLOBAL SIGNAL VENTURES",
+  description: "GLOBAL SIGNAL VENTURES funding and automated trading platform",
   icons: [
     { rel: "icon", url: "/favicon.svg", type: "image/svg+xml" },
   ],
